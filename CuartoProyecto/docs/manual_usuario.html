@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>manual_usuario</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="manual-de-usuario">Manual de Usuario</h1>
+<h2 id="sistema-de-gestión-de-usuarios">Sistema de Gestión de
+Usuarios</h2>
+<hr />
+<h2 id="índice">Índice</h2>
+<ol type="1">
+<li><a href="#introducción">Introducción</a></li>
+<li><a href="#acceso-al-sistema">Acceso al Sistema</a></li>
+<li><a href="#registro-de-usuarios">Registro de Usuarios</a></li>
+<li><a href="#panel-de-administrador">Panel de Administrador</a></li>
+<li><a href="#panel-de-usuario-vista">Panel de Usuario Vista</a></li>
+</ol>
+<hr />
+<h2 id="introducción">Introducción</h2>
+<p>El Sistema de Gestión de Usuarios es una aplicación web que permite
+registrar, administrar y consultar información de usuarios. El sistema
+cuenta con dos tipos de roles:</p>
+<ul>
+<li><strong>Administrador</strong>: Acceso completo para gestionar
+usuarios y roles</li>
+<li><strong>Vista</strong>: Acceso de solo lectura para consultar
+información</li>
+</ul>
+<hr />
+<h2 id="acceso-al-sistema">Acceso al Sistema</h2>
+<h3 id="iniciar-sesión">Iniciar Sesión</h3>
+<ol type="1">
+<li>Abra su navegador web</li>
+<li>Ingrese la dirección del sistema:
+<code>http://dataenginnerdldh.free.nf</code></li>
+<li>En la página de login, ingrese su <strong>nombre de
+usuario</strong></li>
+<li>Haga clic en <strong>“Ingresar”</strong></li>
+</ol>
+<figure>
+<img src="login_screen.png" alt="Login" />
+<figcaption aria-hidden="true">Login</figcaption>
+</figure>
+<blockquote>
+<p><strong>Nota</strong>: El sistema reconoce automáticamente si usted
+es administrador o usuario de vista.</p>
+</blockquote>
+<h3 id="cerrar-sesión">Cerrar Sesión</h3>
+<ol type="1">
+<li>Haga clic en el botón <strong>“Cerrar Sesión”</strong> ubicado en la
+esquina superior derecha</li>
+<li>Será redirigido a la página de inicio de sesión</li>
+</ol>
+<hr />
+<h2 id="registro-de-usuarios">Registro de Usuarios</h2>
+<h3 id="crear-nueva-cuenta">Crear Nueva Cuenta</h3>
+<ol type="1">
+<li>En la página de login, haga clic en <strong>“¿No tienes cuenta?
+Regístrate”</strong></li>
+<li>Complete el formulario con la siguiente información:
+<ul>
+<li><strong>Nombre Completo</strong>: Su nombre como aparecerá en el
+sistema</li>
+<li><strong>Newsletter</strong>: Marque si desea recibir boletines</li>
+<li><strong>Género</strong>: Seleccione Masculino, Femenino u Otro</li>
+<li><strong>País</strong>: Seleccione su país de residencia</li>
+<li><strong>Fecha de Nacimiento</strong>: Ingrese su fecha de
+nacimiento</li>
+</ul></li>
+<li>Haga clic en <strong>“Registrar Usuario”</strong></li>
+<li>Recibirá un mensaje de confirmación</li>
+<li>Use su <strong>nombre completo</strong> para iniciar sesión</li>
+</ol>
+<hr />
+<h2 id="panel-de-administrador">Panel de Administrador</h2>
+<p>El administrador tiene acceso a dos secciones principales:</p>
+<h3 id="usuarios-del-sistema">Usuarios del Sistema</h3>
+<p>Esta sección muestra los usuarios que pueden acceder al sistema con
+sus roles.</p>
+<p><strong>Acciones disponibles:</strong> - <strong>Promover a
+Admin</strong>: Convierte un usuario Vista en Administrador -
+<strong>Degradar a Vista</strong>: Convierte un Administrador en usuario
+Vista - <strong>Eliminar</strong>: Elimina el usuario del sistema</p>
+<h3 id="ver-registros">Ver Registros</h3>
+<p>Esta sección muestra todos los usuarios registrados en el
+sistema.</p>
+<p><strong>Acciones disponibles:</strong> - <strong>Hacer
+Admin</strong>: Agrega al usuario como administrador del sistema -
+<strong>Editar</strong>: Modifica los datos del usuario -
+<strong>Eliminar</strong>: Elimina el registro del usuario</p>
+<h4 id="editar-usuario">Editar Usuario</h4>
+<ol type="1">
+<li>Haga clic en <strong>“Editar”</strong> junto al usuario deseado</li>
+<li>Modifique los campos necesarios:
+<ul>
+<li>Nombre Completo</li>
+<li>Newsletter</li>
+<li>Género</li>
+<li>País</li>
+<li>Fecha de Nacimiento</li>
+</ul></li>
+<li>Haga clic en <strong>“Guardar Cambios”</strong></li>
+</ol>
+<hr />
+<h2 id="panel-de-usuario-vista">Panel de Usuario Vista</h2>
+<p>Los usuarios con rol Vista tienen acceso de <strong>solo
+lectura</strong>.</p>
+<h3 id="funcionalidades">Funcionalidades</h3>
+<ul>
+<li>Ver la lista completa de usuarios registrados</li>
+<li>Consultar información de cada usuario</li>
+<li><strong>No puede</strong> editar, eliminar ni cambiar roles</li>
+</ul>
+<hr />
+<h2 id="preguntas-frecuentes">Preguntas Frecuentes</h2>
+<h3 id="olvidé-mi-nombre-de-usuario">¿Olvidé mi nombre de usuario?</h3>
+<p>Contacte al administrador del sistema para recuperar su información
+de acceso.</p>
+<h3 id="por-qué-no-puedo-editar-usuarios">¿Por qué no puedo editar
+usuarios?</h3>
+<p>Solo los administradores tienen permisos de edición. Si necesita
+hacer cambios, solicite a un administrador que lo promueva.</p>
+<h3 id="cómo-me-convierto-en-administrador">¿Cómo me convierto en
+administrador?</h3>
+<p>Un administrador existente debe promoverlo desde el panel de
+“Usuarios del Sistema”.</p>
+<hr />
+<h2 id="soporte">Soporte</h2>
+<p>Para asistencia técnica, contacte al administrador del sistema.</p>
+<hr />
+<p><em>Documento generado el 31 de Enero de 2026</em> <em>Sistema de
+Gestión de Usuarios v2.0</em></p>
+</body>
+</html>
